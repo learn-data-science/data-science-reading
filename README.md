@@ -1,8 +1,10 @@
 # Data Science Reading
 
+See the [Vancouver Data Science Reading Group history](reading-history.md) for dated readings from 2015 through 2026.
+
 ## Selected and proposed papers after 2016-10-12
 
-See [summary of all papers](summary.md) or individual files with the name `YYYY-MM-DD.md`.
+See [earlier summary of selected and proposed papers](summary.md) or individual files with the name `YYYY-MM-DD.md`.
 
 ## Selected papers in 2016
 
